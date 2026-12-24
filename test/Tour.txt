@@ -1,0 +1,20 @@
+Rex has 4 legs, 12.50 kg, 20 bytes
+5 < 7 < 10
+17 1024
+88 5566 11223344
+ABCD
+zero
+few
+4?
+6?
+8?
+[ten]
+12?
+[eleven]
+10
+0 fine
+1 fine
+2 fine
+caught TooBig
+1010 1,234,567 0000BEEF 1.234500e+03
+0.8414709848 2.7182818285 1.4142135624

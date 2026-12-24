@@ -1,0 +1,7 @@
+Hello from HolyC on SH4
+JIT
+1: Hello World
+2: Hello World
+1: Hello Terry
+2: Hello Terry
+1: Hello World
